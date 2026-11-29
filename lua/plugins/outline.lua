@@ -29,6 +29,8 @@ return
                     -- Where to open the split window: right/left
                     position = 'left',
                     auto_jump = true,
+                    width = 18,
+                    relative_width = true,
                 },
                 outline_items = {
                     show_symbol_lineno = true
